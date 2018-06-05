@@ -1,6 +1,6 @@
 A Auto Build uses only a csv file, which can be created with Excel to make it more readable to hold variables, and to tell it what yaml file to use.  In this example I wanted to show you can use variables, and static data within the yaml.
 
-Create a csv file in the yaml directory, you can figure out what is needed for variables by looking at the templates in the templates directory.  For this example you can see the base yaml template is template_auto_build_v2.yml.
+Create a csv file in the yaml directory, you can figure out what is needed for variables by looking at the [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) in the [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) directory.  For this example you can see the base yaml [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) is template_auto_build_v2.yml.
 
 1. Create csv file for your variables.
 2. Use the cli to run a build, something like this "python QuickConfigTemplates run_build -a -t auto_build_v2.csv -c" this is dependent on if you are running from source, or compiled, compiled will look something like this "QuickConfigTemplates run_build -a -t auto_build_v2.csv -c"
