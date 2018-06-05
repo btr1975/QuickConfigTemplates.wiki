@@ -2,7 +2,7 @@
 Create a yml file in the yaml directory, you can figure out what is needed for variables by looking at the [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) in the [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) directory.  For this example you can see the base [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) is iosxr_base.jinja2, if you look at that [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates) you can follow it along to the child [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates).  There is example data in all the [templates](https://github.com/btr1975/QuickConfigTemplates/tree/master/templates).
 
 1. Create yml file for your config.
-2. Use the cli to run a build, something like this "python QuickConfigTemplates regular_build regular_build_v2.yml -c" this is dependent on if you are running from source, or compiled, compiled will look something like this "QuickConfigTemplates regular_build regular_build_v2.yml -c"
+2. Use the cli to run a build, something like this "python QuickConfigTemplates regular_build regular_build_with_vars_v2.yml -c" this is dependent on if you are running from source, or compiled, compiled will look something like this "QuickConfigTemplates regular_build regular_build_with_vars_v2.yml -c"
 
 ### Example yml data regular_build_with_vars_v2.yml
 ```yaml
