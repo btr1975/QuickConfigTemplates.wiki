@@ -2,3 +2,4 @@ QuickConfigTemplates uses a [yaml](http://yaml.org/) file with your variable dat
 
 * [CLI Help](https://github.com/btr1975/QuickConfigTemplates/wiki/CLI-Help)
 * [Regular Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build)
+* [Auto Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Auto-Build)
