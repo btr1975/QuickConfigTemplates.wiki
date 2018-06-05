@@ -80,3 +80,40 @@ data:
                 informs: true
 
 ```
+### The above will produce something like this
+```text
+Ticket Number: TKTNUMBER01
+<SOME-ROUTER01, 1.1.1.1>
+
+snmp-server vrf VRF_NAME
+ host 192.168.1.1 traps version 2c somekey
+ host 192.168.1.1 informs version 2c somekey
+snmp-server vrf VRF_NAME
+ host 192.168.2.1 traps version 2c somekey
+snmp-server vrf VRF_NAME
+ host 192.168.3.1 informs version 2c somekey
+snmp-server host 192.168.4.1 traps version 2c somekey
+snmp-server host 192.168.4.1 informs version 2c somekey
+snmp-server host 192.168.5.1 traps version 2c somekey
+snmp-server host 192.168.6.1 informs version 2c somekey
+
+</SOME-ROUTER01, 1.1.1.1>
+
+
+Ticket Number: TKTNUMBER02
+<SOME-ROUTER02, 1.1.1.1>
+
+snmp-server vrf VRF_NAME
+ host 192.168.1.1 traps version 2c somekey
+ host 192.168.1.1 informs version 2c somekey
+snmp-server vrf VRF_NAME
+ host 192.168.2.1 traps version 2c somekey
+snmp-server vrf VRF_NAME
+ host 192.168.3.1 informs version 2c somekey
+snmp-server host 192.168.4.1 traps version 2c somekey
+snmp-server host 192.168.4.1 informs version 2c somekey
+snmp-server host 192.168.5.1 traps version 2c somekey
+snmp-server host 192.168.6.1 informs version 2c somekey
+
+</SOME-ROUTER02, 1.1.1.1>
+```
