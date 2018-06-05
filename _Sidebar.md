@@ -1,4 +1,5 @@
 * [Home](https://github.com/btr1975/QuickConfigTemplates/wiki)
 * [Getting Started](https://github.com/btr1975/QuickConfigTemplates/wiki/Getting-Started)
 * [How to Use](https://github.com/btr1975/QuickConfigTemplates/wiki/How-to-Use)
+  * [CLI Help](https://github.com/btr1975/QuickConfigTemplates/wiki/CLI-Help)
   * [Regular Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build)
