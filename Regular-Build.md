@@ -95,8 +95,6 @@ snmp-server host 192.168.6.1 informs version 2c somekey
 
 </SOME-ROUTER01, 1.1.1.1>
 
-
-Ticket Number: TKTNUMBER02
 <SOME-ROUTER02, 1.1.1.1>
 
 snmp-server vrf VRF_NAME
