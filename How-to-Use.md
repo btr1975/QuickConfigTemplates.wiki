@@ -1,3 +1,4 @@
 QuickConfigTemplates uses a [yaml](http://yaml.org/) file with your variable data, and a [Jinja2](http://jinja.pocoo.org/) template to create configurations.  I have supplied quite a few templates by default for IOS, NX-OS, and IOS-XR, but you can create whatever you want.
 
+* [CLI Help](https://github.com/btr1975/QuickConfigTemplates/wiki/CLI-Help)
 * [Regular Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build)
