@@ -1,1 +1,1 @@
-* [Regular Build]
+* [Regular Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build)
