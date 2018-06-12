@@ -68,7 +68,7 @@ snmp-server host 192.168.6.1 informs version 2c abcdef
 
 </SOME-ROUTER01, 1.1.1.1>
 ```
-### Using Lists in vars
+### Using Lists in vars [Jinja2 Reference](http://jinja.pocoo.org/docs/2.10/templates/#list-of-control-structures)
 You can use lists in the vars section by doing the following
 1. Create the list of items in vars
 2. Create a for loop where you want the data
