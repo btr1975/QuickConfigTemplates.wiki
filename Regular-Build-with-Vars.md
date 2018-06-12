@@ -143,3 +143,112 @@ evpn
 
 </device>
 ```
+### Another Example Using Lists in vars [Jinja2 Reference](http://jinja.pocoo.org/docs/2.10/templates/#list-of-control-structures)
+```yaml
+---
+version: 2
+vars:
+    real_ips:
+    -   192.168.1.1
+    -   192.168.1.2
+    -   192.168.1.3
+    -   192.168.1.4  
+    -   192.168.1.5
+    -   192.168.1.6
+    -   192.168.1.7
+    -   192.168.1.8
+    a_3rd_oct: 31
+    b_3rd_oct: 43
+data:
+-   template: nxos_base.jinja2
+    devices:
+    -   device:
+        -   devicename: DEVICE-A
+            management_ip: 10.1.1.1
+            static_nats:
+            {% for real_ip in real_ips%}
+            -   nat_type: inside
+                nat_ip: 10.27.{{ a_3rd_oct }}.{{ loop.index }}
+                real_ip: {{ real_ip }}
+            {% endfor %}
+                
+    -   device:
+        -   devicename: DEVICE-B
+            management_ip: 10.1.1.2
+            static_nats:
+            {% for real_ip in real_ips%}
+            -   nat_type: inside
+                nat_ip: 10.27.{{ a_3rd_oct }}.{{ loop.index }}
+                real_ip: {{ real_ip }}
+            {% endfor %}
+                
+    -   device:
+        -   devicename: DEVICE-C
+            management_ip: 10.1.1.3
+            static_nats:
+            {% for real_ip in real_ips%}
+            -   nat_type: inside
+                nat_ip: 10.27.{{ b_3rd_oct }}.{{ loop.index }}
+                real_ip: {{ real_ip }}
+            {% endfor %}
+
+    -   device:
+        -   devicename: DEVICE-D
+            management_ip: 10.1.1.4
+            static_nats:
+            {% for real_ip in real_ips%}
+            -   nat_type: inside
+                nat_ip: 10.27.{{ b_3rd_oct }}.{{ loop.index }}
+                real_ip: {{ real_ip }}
+            {% endfor %} 
+```
+### The above will produce something like this
+```text
+<DEVICE-A, 10.1.1.1>
+ip nat inside source static 192.168.1.1 10.27.31.1
+ip nat inside source static 192.168.1.2 10.27.31.2
+ip nat inside source static 192.168.1.3 10.27.31.3
+ip nat inside source static 192.168.1.4 10.27.31.4
+ip nat inside source static 192.168.1.5 10.27.31.5
+ip nat inside source static 192.168.1.6 10.27.31.6
+ip nat inside source static 192.168.1.7 10.27.31.7
+ip nat inside source static 192.168.1.8 10.27.31.8
+
+</DEVICE-A, 10.1.1.1>
+
+<DEVICE-B, 10.1.1.2>
+ip nat inside source static 192.168.1.1 10.27.31.1
+ip nat inside source static 192.168.1.2 10.27.31.2
+ip nat inside source static 192.168.1.3 10.27.31.3
+ip nat inside source static 192.168.1.4 10.27.31.4
+ip nat inside source static 192.168.1.5 10.27.31.5
+ip nat inside source static 192.168.1.6 10.27.31.6
+ip nat inside source static 192.168.1.7 10.27.31.7
+ip nat inside source static 192.168.1.8 10.27.31.8
+
+</DEVICE-B, 10.1.1.2>
+
+<DEVICE-C, 10.1.1.3>
+ip nat inside source static 192.168.1.1 10.27.43.1
+ip nat inside source static 192.168.1.2 10.27.43.2
+ip nat inside source static 192.168.1.3 10.27.43.3
+ip nat inside source static 192.168.1.4 10.27.43.4
+ip nat inside source static 192.168.1.5 10.27.43.5
+ip nat inside source static 192.168.1.6 10.27.43.6
+ip nat inside source static 192.168.1.7 10.27.43.7
+ip nat inside source static 192.168.1.8 10.27.43.8
+
+</DEVICE-C, 10.1.1.3>
+
+<DEVICE-D, 10.1.1.4>
+ip nat inside source static 192.168.1.1 10.27.43.1
+ip nat inside source static 192.168.1.2 10.27.43.2
+ip nat inside source static 192.168.1.3 10.27.43.3
+ip nat inside source static 192.168.1.4 10.27.43.4
+ip nat inside source static 192.168.1.5 10.27.43.5
+ip nat inside source static 192.168.1.6 10.27.43.6
+ip nat inside source static 192.168.1.7 10.27.43.7
+ip nat inside source static 192.168.1.8 10.27.43.8
+
+</DEVICE-D, 10.1.1.4>
+```
