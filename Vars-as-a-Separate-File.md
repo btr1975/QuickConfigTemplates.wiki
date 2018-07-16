@@ -6,9 +6,9 @@ vars:
     interface: Eth1/21
     dot1q_tag: 400
     interface_description: Something to say 
-'''
+```
 
-### Example 
+### Example using the vars.yml
 ```yaml
 version: 2
 {% include "vars.yml" %}
