@@ -1,7 +1,8 @@
 ### The config.yml is located in the Data directory, and it controls where you look for templates, yml, and various other things
 
+### Base config.yml
 ```yaml
---- # QuickConfigTemplates Version: 1.0.13
+--- # QuickConfigTemplates Version: 1.0.12
 config:
   yml_directory:
   templates_directory:
