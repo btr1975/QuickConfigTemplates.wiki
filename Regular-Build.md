@@ -5,6 +5,7 @@ Create a yml file in the yaml directory, you can figure out what is needed for v
 
 ### Example data, regular_build_v2.yml
 ```yaml
+---
 version: 2
 data:
 -   template: iosxr_base.jinja2
