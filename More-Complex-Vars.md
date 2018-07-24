@@ -1,5 +1,7 @@
 ### This is a more complex vars section, it allows for vested information in your variables
 
+
+### Example Data
 ```yaml
 ---
 version: 2
