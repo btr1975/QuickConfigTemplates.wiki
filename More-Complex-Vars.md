@@ -1,7 +1,7 @@
 ### This is a more complex vars section, it allows for vested information in your variables
 
 
-### Example Data
+### Example Data [Jinja2 Reference](http://jinja.pocoo.org/docs/2.10/templates/)
 ```yaml
 ---
 version: 2
