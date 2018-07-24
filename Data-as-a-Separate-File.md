@@ -2,6 +2,7 @@
 
 ### Example vars.yml file data
 ```yaml
+---
 version: 2
 vars:
     interface: Eth1/21
