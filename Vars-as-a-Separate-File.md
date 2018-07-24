@@ -10,6 +10,7 @@ vars:
 
 ### Example using the vars.yml
 ```yaml
+---
 version: 2
 {% include "vars.yml" %}
 
