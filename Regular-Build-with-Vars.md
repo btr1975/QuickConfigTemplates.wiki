@@ -6,6 +6,7 @@ Create a yml file in the yaml directory, you can figure out what is needed for v
 
 ### Example yml data regular_build_with_vars_v2.yml
 ```yaml
+---
 version: 2
 vars:
     vrf_name: SOME_VRF
