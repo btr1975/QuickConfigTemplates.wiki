@@ -2,7 +2,7 @@
 
 ### Base config.yml
 ```yaml
---- # QuickConfigTemplates Version: 1.0.12
+--- # QuickConfigTemplates Version: 1.0.13
 config:
   yml_directory:
   templates_directory:
