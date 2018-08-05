@@ -10,3 +10,4 @@
     * [More Complex Vars Structure](https://github.com/btr1975/QuickConfigTemplates/wiki/More-Complex-Vars)
   * [Auto Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Auto-Build)
   * [Custom Jinja2 Filters](https://github.com/btr1975/QuickConfigTemplates/wiki/Custom-Jinja2-Filters-to-use-in-Templates)
+* [Version Change Log](https://github.com/btr1975/QuickConfigTemplates/wiki/Version-Change-Log)
