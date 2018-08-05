@@ -4,7 +4,7 @@
   * [CLI Help](https://github.com/btr1975/QuickConfigTemplates/wiki/CLI-Help)
   * [Using config.yml](https://github.com/btr1975/QuickConfigTemplates/wiki/Using-the-config.yml)
   * [Regular Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build)
-  * [Regular Build with Vars](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build-with-Vars) **My Favorite**
+  * [Regular Build with Vars](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build-with-Vars)
     * [Vars as a Separate File](https://github.com/btr1975/QuickConfigTemplates/wiki/Vars-as-a-Separate-File)
     * [Data as a Separate File](https://github.com/btr1975/QuickConfigTemplates/wiki/Data-as-a-Separate-File)
     * [More Complex Vars Structure](https://github.com/btr1975/QuickConfigTemplates/wiki/More-Complex-Vars)
