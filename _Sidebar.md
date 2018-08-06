@@ -11,5 +11,6 @@
   * [Auto Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Auto-Build)
   * [Remote Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Remote-Builds)
     * [Remote Build Standard YAML](https://github.com/btr1975/QuickConfigTemplates/wiki/Remote-Build-Standard-YAML)
+    * [Remote Build Remote YAML Template](https://github.com/btr1975/QuickConfigTemplates/wiki/Remote-Build-Remote-YAML-Template)
   * [Custom Jinja2 Filters](https://github.com/btr1975/QuickConfigTemplates/wiki/Custom-Jinja2-Filters-to-use-in-Templates)
 * [Version Change Log](https://github.com/btr1975/QuickConfigTemplates/wiki/Version-Change-Log)
