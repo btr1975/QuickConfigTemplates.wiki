@@ -1,4 +1,4 @@
-### A remote build uses a QuickConfigTemplates-Server.  There is a development server built into QuickConfigTemplates.  You start it by using the run_server option.  It defaults to running http://<i></i>127.0.0.1:5000, using URI /qct/api/v1.  There are 2 ways to use a remote build, the REST client will decide what is done.
+A remote build uses a QuickConfigTemplates-Server.  There is a development server built into QuickConfigTemplates.  You start it by using the run_server option.  It defaults to running http://<i></i>127.0.0.1:5000, using URI /qct/api/v1.  There are 2 ways to use a remote build, the REST client will decide what is done.
 
 1. The first way uses the same format as a typical yaml format for QCT, but it takes the yaml that is produced, and sends it 
    to a remote server to build the config.  This will allow you to store custom templates centrally so you can have a team 
