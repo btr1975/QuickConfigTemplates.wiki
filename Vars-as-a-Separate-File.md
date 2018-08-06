@@ -1,4 +1,4 @@
-### This is used to keep your vars in a separate file for use in a Vars build
+This is used to keep your vars in a separate file for use in a Vars build
 
 ### Example vars.yml file data
 ```yaml
