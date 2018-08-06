@@ -5,4 +5,5 @@ QuickConfigTemplates uses a [yaml](http://yaml.org/) file with your variable dat
 * [Regular Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build)
 * [Regular Build with Vars](https://github.com/btr1975/QuickConfigTemplates/wiki/Regular-Build-with-Vars) **My Favorite**
 * [Auto Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Auto-Build)
+* [Remote Build](https://github.com/btr1975/QuickConfigTemplates/wiki/Remote-Builds)
 * [Custom Jinja2 Filters](https://github.com/btr1975/QuickConfigTemplates/wiki/Custom-Jinja2-Filters-to-use-in-Templates)
