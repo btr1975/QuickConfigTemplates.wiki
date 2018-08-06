@@ -1,4 +1,4 @@
-### The config.yml is located in the Data directory, and it controls where you look for templates, yml, and various other things
+The config.yml is located in the Data directory, and it controls where you look for templates, yml, and various other things
 
 ### Base config.yml
 ```yaml
