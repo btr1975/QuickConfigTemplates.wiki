@@ -1,3 +1,10 @@
+The following would be run with run_build using option -r
+
+#### What is happening when it runs
+1. The data is sent to the server.
+2. The server looks up the template.
+3. The server builds the config.
+
 ### Example Data, test.yml
 ```yaml
 ---
