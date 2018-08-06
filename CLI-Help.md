@@ -1,5 +1,5 @@
-### This output is from Version 1.0.13.prod
-## -h
+This output is from Version 1.0.13.prod
+### -h
 ```text
 usage: QuickConfigTemplates [-h] [-d DEBUG] [-f FOLDER] [-o OUTPUTFILE] [-v]
                             {run_build,run_server,pl_create,rm_create,acl_create}
@@ -31,7 +31,7 @@ commands:
     rm_create           Create Route-Map YML from a Route-Map
     acl_create          Create ACL YML from a ACL
 ```
-## run_build -h
+### run_build -h
 ```text
 usage: QuickConfigTemplates run_build [-h] [-a] [-b BEGIN [BEGIN ...]] [-c]
                                       [-i INCLUDE [INCLUDE ...]] [-j]
@@ -60,7 +60,7 @@ optional arguments:
                         The filename of the csv for variable replacement
   -y, --yml             Display the config, in YML format
 ```
-## run_server -h
+### run_server -h
 ```text
 usage: QuickConfigTemplates run_server [-h] [-i IP] [-d] [-p PORT] [-u URI]
 
@@ -71,7 +71,7 @@ optional arguments:
   -p PORT, --port PORT  The port to listen on.
   -u URI, --uri URI     The base api uri, default is /qct/api/v1
 ```
-## pl_create -h
+### pl_create -h
 ```text
 usage: QuickConfigTemplates pl_create [-h] [-c] [-r] file_name
 
@@ -84,7 +84,7 @@ optional arguments:
   -r, --reset_sequences
                         Reset sequence numbers
 ```
-## rm_create -h
+### rm_create -h
 ```text
 usage: QuickConfigTemplates rm_create [-h] [-c] [-r] file_name
 
@@ -97,7 +97,7 @@ optional arguments:
   -r, --reset_sequences
                         Reset sequence numbers
 ```
-## acl_create -h
+### acl_create -h
 ```text
 usage: QuickConfigTemplates acl_create [-h] [-c] [-r] file_name
 
