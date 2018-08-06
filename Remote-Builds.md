@@ -5,4 +5,5 @@ A remote build uses a QuickConfigTemplates-Server.  There is a development serve
    of people using them. [Example](https://github.com/btr1975/QuickConfigTemplates/wiki/Remote-Build-Standard-YAML)
 
 2. The second uses a remote yaml template.  So you make the vars yaml locally and send it to a remote server to build.  This 
-   will allow you to fill in what you want hard set of your yaml templates, and fill in the vars with the data you send.
+   will allow you to fill in what you want hard set of your yaml templates, and fill in the vars with the data you send. 
+   [Example](https://github.com/btr1975/QuickConfigTemplates/wiki/Remote-Build-Remote-YAML-Template)
