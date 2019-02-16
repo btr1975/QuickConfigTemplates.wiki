@@ -3,3 +3,7 @@
 
 ## Added requirement for colorama
 * Added colorama
+
+## Enhancements
+* Added colorized output
+* Windows compiled version is compiled with Python 3.7.2
