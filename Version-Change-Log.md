@@ -10,3 +10,4 @@
 * [1.0.13.prod](https://github.com/btr1975/QuickConfigTemplates/wiki/Version-1.0.13.prod)
 * [1.0.14.prod](https://github.com/btr1975/QuickConfigTemplates/wiki/Version-1.0.14.prod)
 * [1.0.15.prod](https://github.com/btr1975/QuickConfigTemplates/wiki/Version-1.0.15.prod)
+* [1.0.16.prod](https://github.com/btr1975/QuickConfigTemplates/wiki/Version-1.0.16.prod)
